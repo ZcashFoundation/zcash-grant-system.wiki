@@ -21,7 +21,7 @@ You can stop it by running
 ```sh
 ps aux | grep zcashd
 # Grab the process id and then run
-kill $pid
+kill (pid)
 ```
 
 ## Mining blocks & getting funds
@@ -29,10 +29,10 @@ kill $pid
 Blocks must be mined manually in regtest mode. You can do so by running
 
 ```
-zcash-cli -regtest generate $numBlocks
+zcash-cli -regtest generate (num blocks)
 ```
 
-ZCash has a 100 block 
+This will generate blocks that reward you with the coinbase. You can run `z_gettotalbalance` after to confirm you now have money.
 
 ## Wiping regtest
 

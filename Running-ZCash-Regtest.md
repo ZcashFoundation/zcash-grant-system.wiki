@@ -4,10 +4,10 @@ In order to run zcash regtest, you'll need `zcashd` and `zcash-cli`. You can get
 
 ## Running regtest
 
-Run the following to get the regtest daemon started
+Run the following to get the regtest daemon started (Refer to README if you're running )
 
 ```sh
-zcashd -regtest -daemon
+zcashd -experimentalfeatures -developersapling -daemon -datadir=./.zcash
 ```
 
 Confirm it's running by using `zcash-cli` to check something:
@@ -24,6 +24,8 @@ ps aux | grep zcashd
 kill (pid)
 ```
 
+
+
 ## Mining blocks & getting funds
 
 Blocks must be mined manually in regtest mode. You can do so by running
@@ -32,8 +34,16 @@ Blocks must be mined manually in regtest mode. You can do so by running
 zcash-cli -regtest generate (num blocks)
 ```
 
-This will generate blocks that reward you with the coinbase. You can run `z_gettotalbalance` after to confirm you now have money.
+This will generate blocks that reward you with the coinbase. You can run `z_gettotalbalance` after to confirm you now have money. It takes ~100 blocks before you start being able to access mining rewards.
+
+
+
+## Reading logs
+
+You can `tail -f .zcash/regtest/debug.log` if you want to monitor logs. Running zcashd with `debug=1` will add a lot more detail to the logging.
+
+
 
 ## Wiping regtest
 
-If you want to start regtest over from scratch, just delete the whole regtest folder (Typically `/Users/{your-username}/Library/Application Support/Zcash/regtest`.) If you can't find it, try running `zcashd -regtest` again and it'll tell you it can't get a lock on where regtest is already running.
+If you want to start regtest over from scratch, just delete the whole regtest folder (`.zcash/regtest` if run using command in README) and start again.

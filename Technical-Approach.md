@@ -17,4 +17,4 @@ Funds with no associated payment disclosure / memo data are left to be disbursed
 
 
 ##### NOTE
-This approach can be greatly simplified with the addition of view keys for Sapling addresses. Although [there has been no target date set as of yet](https://chat.zcashcommunity.com/channel/dev-infrastructure?msg=ozytX5Lj3XcRgNbKY), a future implementation could take advantage of Sapling based viewkeys.  
+This approach can be greatly simplified with the addition of view keys for Sapling addresses. Although [there has been no target date set as of yet](https://chat.zcashcommunity.com/channel/dev-infrastructure?msg=ozytX5Lj3XcRgNbKY), a future implementation could take advantage of Sapling based viewkeys to remove memo fields and payment disclosures.  

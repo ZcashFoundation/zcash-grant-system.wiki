@@ -2,6 +2,11 @@
 
 In order to run zcash regtest, you'll need `zcashd` and `zcash-cli`. You can get those by following this guide: https://zcash.readthedocs.io/en/latest/rtd_pages/user_guide.html#installation
 
+I also suggest setting up an alias for running regtest commands, something like
+```
+alias zreg='zcash-cli -regtest -rpcuser=zcash_user -rpcpassword=zcash_password'
+```
+
 ## Running regtest
 
 Run the following to get the regtest daemon started (Refer to README if you're running )

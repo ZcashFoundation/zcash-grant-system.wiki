@@ -1,13 +1,12 @@
 ### Technical Approach to ZCash RPC Integration
-
 The integration with the ZCash RPC API will enable the ZCash Grant System to display balances of funded proposals.
 
-Requirements:
+##### Requirements
 
-1. Sapling
-2. No private keys stored on hot server.
+- Sapling
+- No private keys stored on hot server.
 
-Approach:
+##### Approach
 
 Rely on a combination of user provided payment disclosures and memo input data to track which funds should be directed towards which proposals.
 

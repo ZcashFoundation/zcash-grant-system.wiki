@@ -12,7 +12,7 @@ alias zreg='zcash-cli -regtest -rpcuser=zcash_user -rpcpassword=zcash_password'
 Run the following to get the regtest daemon started (Refer to README if you're running )
 
 ```sh
-zcashd -experimentalfeatures -developersapling -daemon -datadir=./.zcash
+zcashd -daemon -datadir=./.zcash
 ```
 
 Confirm it's running by using `zcash-cli` to check something:

@@ -24,9 +24,7 @@ zcash-cli -regtest getnetworkinfo
 You can stop it by running
 
 ```sh
-ps aux | grep zcashd
-# Grab the process id and then run
-kill (pid)
+zcash-cli -regtest stop
 ```
 
 

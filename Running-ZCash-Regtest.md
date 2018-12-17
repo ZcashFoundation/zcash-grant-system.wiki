@@ -10,7 +10,7 @@ All future commands in this doc will assume you have a `zreg` alias setup.
 
 ## Running regtest
 
-Run the following to get the regtest daemon started (Refer to README if you're running )
+Run the following to get the regtest daemon started (Refer to README if you're running for the first time.)
 
 ```sh
 zcashd -daemon -datadir=./.zcash

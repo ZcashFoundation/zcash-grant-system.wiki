@@ -5,7 +5,7 @@ The blockchain microservice is split into a websocket server and a REST API serv
 # Websocket Server
 
 A websocket server provides real-time information on contributions. All business logic is separated by `notifiers` which have their own namespace and set of messages for sending and receiving. All websocket messages are formatted redux style, like so:
-```
+```js
 {
   "type": "namespace:type",
   "payload": { /* anything */ }
@@ -38,7 +38,7 @@ An Express REST API is provided to allow for request-response interactions from 
 * `contributionId` (number) - The numeric contribution ID from the backend. Must be numeric, since it will be used as address derivation index.
 
 **Response**:
-```
+```json
 {
   "data": {
     "transparent": "tm5vA...",
@@ -58,7 +58,7 @@ An Express REST API is provided to allow for request-response interactions from 
 * `disclosure` (string) - Hex disclosure from `z_getpaymentdisclosure`.
 
 **Response**:
-```
+```json
 {
   "data": {
     "valid": true

@@ -55,13 +55,16 @@ zreg z_sendmany T_ADDR_HERE '[{"address": "Z_ADDR_HERE", "amount": 10}]'
 ```
 
 This will create a new operation which you can check in on by running
+
 ```
 zreg z_getoperationstatus '["OPID_HERE"]'
 ```
 
+Zcash sends are done asynchronously due to the time it takes to generate a sprout transaction. It should take about 40 seconds before the status becomes "success".
+
 You will need to send the precise amount of zcash that you have in your UTXO, since z_sendmany does not allow for change. So you'll likely need to run `z_getoperationstatus`, see how much you're off by, and add it to your amount.
 
-Now that you've got your coinbase money in a non-coinbase address, you're free to send it around as you see fit. Thank god!
+Once the operation runs successfully, you'll need to mine a few blocks, and your funds will be available in the new address. Now that you've got your coinbase money in a non-coinbase address, you're free to send it around as you see fit. Thank god!
 
 
 ## Reading logs

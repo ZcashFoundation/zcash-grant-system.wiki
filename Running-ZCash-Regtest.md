@@ -51,8 +51,9 @@ zreg getnewaddress
 zreg z_getnewaddress sprout
 
 # Send money to z-address, change amount as needed
-zreg z_sendmany T_ADDR_HERE '[{"address": "Z_ADDR_HERE", "amount": 10}]'
+zreg z_sendmany T_ADDR_HERE '[{"address": "Z_ADDR_HERE", "amount": 9.9999}]'
 ```
+<sup>Send 9.9999 because coinbases can't have any dust, and the default tx fee is 0.0001</sup>
 
 This will create a new operation which you can check in on by running
 
